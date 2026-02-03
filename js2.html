@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  </head>
+
+  <body>
+    <button>Start Machine</button>
+    <p>The machine is stopped</p>
+    
+    <script>
+      const btn = document.querySelector("button");
+      const txt = document.querySelector("p");
+
+      btn.addEventListener("click", updateBtn);
+
+      function updateBtn(){
+	  if (btn.textContent === "Start Machine") {
+	      btn.textContent =   "Stop Machine" ;
+	      txt.textContent =   "The Machine Has Started!";
+	  } else {
+	      btn.textContent =   "Start Machine";
+	      txt.textContent =   "The Machine Is Stopped";
+	  }
+      }
+      
+    
+    
+    </script>
+  </body>
+
+</html>
