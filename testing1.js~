@@ -1,0 +1,12 @@
+let age=18;
+let mage=5;
+
+function checkAge(age, mage)                                         {
+    if (age>=18){return true;                                        }
+    else        {return confirm("Did your parents say it's ok?");    }
+                                                                     }
+
+function cAge(age, mage)                                             {
+    if (age>=18){return true;                                        }
+                {return confirm("Did your parent's let you?");       }
+                                                                     }
